@@ -1,0 +1,17 @@
+<table>
+<tr>
+<td>  Check TEST server environment settings </td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td></td>
+<td> 1. Go to TEST server
+<br> 2. Log as sysadm 
+<br> 3. Navigation> Documents> PLM Configuration Project> <Configuration> tab
+<br> 4. Check following parameter: 
+<br>Environment = Testing Environment </td>
+<td> 4. "Environment" = "Testing Environment". If the "Environment" parameter is empty, perform the "Settings TEST Environment" step for the intended TEST server.</td>
+</tr>
+</table>
+
